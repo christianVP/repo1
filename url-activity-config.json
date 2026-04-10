@@ -1,0 +1,16 @@
+{
+  "Urls": [
+    "https://example.com",
+    "https://example.org",
+    "https://httpbin.org/get"
+  ],
+  "MinDelaySeconds": 30,
+  "MaxDelaySeconds": 180,
+  "RequestTimeoutSeconds": 20,
+  "LogFile": "C:\\ProgramData\\UrlActivitySimulator\\activity.log",
+  "UserAgents": [
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:126.0) Gecko/20100101 Firefox/126.0",
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
+  ]
+}
